@@ -64,5 +64,118 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SimTrip is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://simtrip.ru
+SimTrip provides a Russian eSIM travel service, offering digital SIM cards for tourists to access mobile data across multiple countries. The platform lists available countries, package prices, and supports various payment methods such as SBP, T‑Pay, and SberPay. It exposes a read‑only OpenAPI at /ai/openapi.json for country and pricing data, and an MCP endpoint for tool integration. Contact is available via Telegram @simtrip_support and email simtrip.ru@yandex.com.
+
+**Areas:** Company · eSIM · Travel · MobileData · Russia
+
+## SimTrip on APIs.io
+
+Everything profiled for SimTrip is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/simtrip-ru/](https://apis.io/providers/simtrip-ru/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [SimTrip eSIM API](https://apis.io/apis/simtrip-ru/simtrip-esim-api/) — Read‑only API providing country list and eSIM package pricing.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [SimTrip Agentic Access](https://apis.io/agentic-access/simtrip-ru/simtrip-ru-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Simtrip Ru Context](https://apis.io/jsonld/simtrip-ru/simtrip-ru-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SimTrip API Rules](https://apis.io/rules/simtrip-ru/simtrip-ru-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [SimTrip Domain Security](https://apis.io/security/simtrip-ru/simtrip-ru-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [SimTrip Plans Pricing](https://apis.io/plans/simtrip-ru/simtrip-ru-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://simtrip.ru)
+- [Documentation](https://simtrip.ru/ai/openapi.json)
+- [API reference](https://simtrip.ru/llms.txt)
+- [Blog](https://simtrip.ru/blog/)
+- [Privacy policy](https://simtrip.ru/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 25.9** — emerging · rubric 0.30.0 · scored 2026-12-13
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.3 |
+| Contract quality | 12.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 25.5 |
+| Access clarity | 8.5 |
+
+**Agent readiness 13.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 8.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/simtrip-ru/](https://apis.io/providers/simtrip-ru/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SimTrip: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/simtrip-ru/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
